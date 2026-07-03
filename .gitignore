@@ -1,0 +1,32 @@
+# ============================================================================
+# PUBLIC repo contains only: README.md, checks/verify_theory.py, .gitignore
+# Everything below is INTERNAL — kept locally, never pushed.
+# ============================================================================
+
+# internal strategy / planning / theory-with-internal-framing — NOT public
+PLAN.md
+plan2.md
+THEORY.md
+.claude/
+
+# preliminary / confounded experiment code (kept local; not publication-grade — see notes)
+experiment.py
+analysis.py
+analysis_spectral.py
+run.py
+run_spectral.py
+rsi/
+spectral/
+results.json
+
+# degenerate toy (illustrative only; conflates isotropization with preservation)
+toy_recursive_contraction.py
+*.npz
+
+# build artifacts, logs, dead figures, OS cruft
+*.tar.gz
+*.log
+fig*.png
+.DS_Store
+__pycache__/
+*.pyc
